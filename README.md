@@ -3,7 +3,7 @@
 > A wearable assistive device that helps visually impaired users detect obstacles through **touch** and **sound**.
 
 <p align="center">
-  <img src="docs/app-screens.png" alt="Tactile Navigator companion app: welcome screen, obstacle alert, and settings" width="100%">
+  <img src="app-screens.png" alt="Tactile Navigator companion app: welcome screen, obstacle alert, and settings" width="100%">
 </p>
 
 The **Tactile Navigator Glove** uses ultrasonic sensors to detect obstacles in real time. It warns the user with **vibration motors** on the glove and with **spoken alerts** from a companion smartphone app powered by **Google Text-to-Speech (TTS)**, for example:
