@@ -153,10 +153,3 @@ tactile-navigator-glove/
 
 Contributions and accessibility feedback are very welcome. Open an issue to discuss a change, then submit a pull request.
 
-## 📄 License
-
-Released under the [MIT License](LICENSE). *(Change this if you prefer another license.)*
-
-## 👤 Author
-
-**[Your Name]** · [Your University / Course] · [your-email@example.com]
